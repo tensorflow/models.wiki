@@ -1,1 +1,1 @@
-Welcome to the models wiki!
+Welcome to the TensorFlow Model Garden wiki!
