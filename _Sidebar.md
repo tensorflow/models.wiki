@@ -7,4 +7,4 @@
 * [[Coding guidelines]]
     * [[Code review]]
     * [[Code style]]
-* [[Repository Status]]
+* [[Repository status]]
