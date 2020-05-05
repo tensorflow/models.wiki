@@ -17,7 +17,7 @@ and [Guide to the Keras Functional API](https://keras.io/getting-started/functio
   high-level APIs such as [`tf.keras.Model`](https://www.tensorflow.org/api_docs/python/tf/keras/Model), [`tf.keras.layers`](https://www.tensorflow.org/api_docs/python/tf/keras/layers)
   * Check the [guide for writing custom layers and models](https://www.tensorflow.org/guide/keras/custom_layers_and_models) with Keras.
 * Recommend to use Keras APIs such as `model.compile()`, `model.fit()`, `model.evaluate()`, `model.predict()` for model configuration, training, and evaluation loops.
-  * If you need to write your own training & evaluation loops, see this [example code](https://www.tensorflow.org/guide/keras/train_and_evaluate#part_ii_writing_your_own_training_evaluation_loops_from_scratch).
+  * If you need to write your own training & evaluation loops, see this [example code](https://www.tensorflow.org/guide/keras/train_and_evaluate#part_ii_writing_your_own_training_evaluation_loops_from_scratch). However, official models will enforce more restricted requirements to get unified training loops and readability review is required.
 * Use the TensorFLow distribution strategy API ([`tf.distribute.Strategy`](https://www.tensorflow.org/api_docs/python/tf/distribute/Strategy))
   to distribute training workloads to single-host/multi-accelerator as well as
   multi-hosts/multi-accelerator configurations.
