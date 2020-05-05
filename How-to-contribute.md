@@ -3,7 +3,7 @@ this community.
 We appreciate your enthusiasm and contribution in helping our TensorFlow
 model garden.
 
-## :smiley: We welcome contribution
+## We welcome contribution
 
 We recommend that you start by trying one of the smaller and easier issues first.
 If you decide to start on an issue, leave a comment so that other people know
