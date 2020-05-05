@@ -16,22 +16,22 @@ If you are interested in **implementing a research paper code in TensorFlow 2**,
 please take a look at the issues with the following tag. Please pick a research
 paper code waiting for contribution.
 
-[![stat:paper code welcome](https://img.shields.io/github/issues/tensorflow/models/stat%3Apaper%20code%20welcome)](https://github.com/tensorflow/models/labels/stat%3Apaper%20code%20welcome)
+[![stat:paper code welcome](https://img.shields.io/github/issues/tensorflow/models/stat%3Apaper%20code%20welcome)](../../labels/stat%3Apaper%20code%20welcome)
 
-If you want to contribute another research paper code, please read our
+If you want to contribute a new research paper code, please read our
 [[research paper code contribution]] guidelines.
 
 ## :heavy_check_mark: Contributor checklist
 
 Before you contribute source code to a TensorFlow project,
-please review the [CONTRIBUTING.md](https://github.com/tensorflow/models/blob/master/CONTRIBUTING.md)
+please review the [CONTRIBUTING.md](../../CONTRIBUTING.md)
 file.
 
 1. Ensure you have signed the [Contributor License Agreement](https://cla.developers.google.com/about/google-individual?csw=1).
     * All code contributors are required to sign a Contributor License Agreement.
     * Please read this [troubleshooting guide](Contributor-License-Agreements#troubleshooting-clas)
     if you encounter an issue.
-2. Read [contributing guidelines](https://github.com/tensorflow/models/blob/master/CONTRIBUTING.md)
+2. Read [contributing guidelines](How-to-contribute)
    and [[coding guidelines]].
 3. Check if your changes are consistent with the [TensorFlow coding style](https://www.tensorflow.org/community/contribute/code_style).
 
@@ -47,11 +47,10 @@ Our most common contributions include code, documentation, and community support
 * Improve documentation.
 * Answer questions on [Stack Overflow](https://stackoverflow.com/questions/tagged/tensorflow-model-garden).
 * Contribute example notebooks.
-* Investigate [bugs](https://github.com/tensorflow/models/issues?q=is%3Aissue+is%3Aopen+label%3Atype%3Abug)
-  and issues on GitHub.
-* Review and comment on [pull requests](https://github.com/tensorflow/models/pulls)
+* Investigate bugs and issues on GitHub.
+* Review and comment on [pull requests](../../pulls)
   from other developers.
-* Report an [issue](https://github.com/tensorflow/models/issues/new/choose).
+* Report an [issue](../../issues/new/choose).
 * Give a “thumbs up” 👍 on issues that are relevant to you.
 * Reference [TensorFlow Model Garden](https://github.com/tensorflow/models) in your blogs, papers, and articles.
 * Talk about TensorFlow Model Garden on social media.
