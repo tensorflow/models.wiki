@@ -24,14 +24,14 @@ If you want to contribute another research paper code, please read our
 ## :heavy_check_mark: Contributor checklist
 
 Before you contribute source code to a TensorFlow project,
-please review the [CONTRIBUTING.md](CONTRIBUTING.md)
+please review the [CONTRIBUTING.md](https://github.com/tensorflow/models/blob/master/CONTRIBUTING.md)
 file.
 
 1. Ensure you have signed the [Contributor License Agreement](https://cla.developers.google.com/about/google-individual?csw=1).
     * All code contributors are required to sign a Contributor License Agreement.
     * Please read this [troubleshooting guide](Contributor-License-Agreements#troubleshooting-clas)
     if you encounter an issue.
-2. Read [contributing guidelines](CONTRIBUTING.md)
+2. Read [contributing guidelines](https://github.com/tensorflow/models/blob/master/CONTRIBUTING.md)
    and [[coding guidelines]].
 3. Check if your changes are consistent with the [TensorFlow coding style](https://www.tensorflow.org/community/contribute/code_style).
 
