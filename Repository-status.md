@@ -17,7 +17,7 @@
 [![stat:contribution welcome](https://img.shields.io/github/issues/tensorflow/models/stat%3Acontributions%20welcome)](https://github.com/tensorflow/models/labels/stat%3Acontributions%20welcome)
 [![stat:code welcome](https://img.shields.io/github/issues/tensorflow/models/stat%3Apaper%20code%20welcome)](https://github.com/tensorflow/models/labels/stat%3Apaper%20code%20welcome)
 
-PyPI Download Stats
+## PyPI Download Stats
 
 | tf-models-official | tf-models-nightly |
 |--------------------|-------------------|
