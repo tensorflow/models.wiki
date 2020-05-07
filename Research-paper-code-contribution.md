@@ -18,7 +18,7 @@ the TensorFlow Model Garden repository.
 
 | Directory | Requirements |
 |-----------|--------------|
-| [official](official) | • Models implemented using the modelling libraries provided by the Model Garden<br />• Pass the TensorFlow code usability review process<br />• Provide baseline results<br />• Support distributed traininig on GPUs ***and*** TPUs<br />• Reasonable performance on GPUs ***and*** TPUs<br />• Support provided from TensorFlow |
+| [official](official) | • Models implemented using the modelling libraries provided by the Model Garden<br />• Pass the TensorFlow code usability review process<br />• Provide baseline results<br />• Support distributed training on GPUs ***and*** TPUs<br />• Reasonable performance on GPUs ***and*** TPUs<br />• Support provided from TensorFlow |
 | [research](research) | • Models implemented in TensorFlow 2 by paper authors at Google or external contributors<br />• Provide baseline results <br />• Reasonable performance on GPUs ***or*** TPUs<br />• Support provided from maintainers or TensorFlow  |
 | [community](community) | • Models implemented in TensorFlow 2 by external contributors<br />• Reproduce the paper results<br /> |
 
