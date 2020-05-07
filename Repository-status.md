@@ -19,6 +19,7 @@
 
 ## PyPI Download Stats
 
-| tf-models-official | tf-models-nightly |
+| PyPI | Stats |
 |--------------------|-------------------|
-| [![PyPI tf-models-official](https://img.shields.io/pypi/dm/tf-models-official)](https://pypistats.org/packages/tf-models-official) | [![PyPI tf-models-nightly](https://img.shields.io/pypi/dm/tf-models-nightly)](https://pypistats.org/packages/tf-models-nightly) |# 
+| tf-models-official | [![PyPI tf-models-official](https://img.shields.io/pypi/dd/tf-models-official)](https://pypistats.org/packages/tf-models-official) [![PyPI tf-models-official](https://img.shields.io/pypi/dw/tf-models-official)](https://pypistats.org/packages/tf-models-official) [![PyPI tf-models-official](https://img.shields.io/pypi/dm/tf-models-official)](https://pypistats.org/packages/tf-models-official) |
+| tf-models-nightly | [![PyPI tf-models-nightly](https://img.shields.io/pypi/dd/tf-models-nightly)](https://pypistats.org/packages/tf-models-nightly) [![PyPI tf-models-nightly](https://img.shields.io/pypi/dw/tf-models-nightly)](https://pypistats.org/packages/tf-models-nightly) [![PyPI tf-models-nightly](https://img.shields.io/pypi/dm/tf-models-nightly)](https://pypistats.org/packages/tf-models-nightly) |
