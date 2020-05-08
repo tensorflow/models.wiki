@@ -6,7 +6,8 @@ machine learning models to the TensorFlow Model Garden.
 We provide a :pencil: [README template](https://github.com/tensorflow/models/blob/master/.github/README_TEMPLATE.md)
 that describes the information required for publishing a new code implementation.
 
-To contribute a new research paper code, please provide your plans using GitHub issues in this repository before making any pull requests.
+To contribute a new research paper code, please provide your plans using GitHub
+issues in this repository before making any pull requests.
 
 ## Requirements
 
@@ -18,8 +19,8 @@ the TensorFlow Model Garden repository.
 
 | Directory | Requirements |
 |-----------|--------------|
-| [official](official) | • Models implemented using the modelling libraries provided by the Model Garden<br />• Pass the TensorFlow code usability review process<br />• Provide baseline results<br />• Support distributed training on GPUs ***and*** TPUs<br />• Reasonable performance on GPUs ***and*** TPUs<br />• Support provided from TensorFlow |
-| [research](research) | • Models implemented in TensorFlow 2 by paper authors at Google or external contributors<br />• Provide baseline results <br />• Reasonable performance on GPUs ***or*** TPUs<br />• Support provided from maintainers or TensorFlow  |
+| [official](official) | • Provide a model implemented in TensorFlow 2<br />• Use the modelling libraries provided by the Model Garden<br />• Provide baseline results<br />• Support distributed training on GPUs ***and*** TPUs<br />• Reasonable performance on GPUs ***and*** TPUs<br />• Need a SLA (Service Level Agreement) for community support<br />• Pass the TensorFlow code usability review process |
+| [research](research) | • Provide a model implemented in TensorFlow 2<br />• Use the modelling libraries provided by the Model Garden for supported ML tasks<br />• Provide baseline results <br />• Reasonable performance on GPUs ***or*** TPUs<br />• Need a SLA (Service Level Agreement) for community support  |
 | [community](community) | • Models implemented in TensorFlow 2 by external contributors<br />• Reproduce the paper results<br /> |
 
 ### Model selection
@@ -35,7 +36,8 @@ the TensorFlow Model Garden repository.
 
 ### Pre-trained models
 
-* Pre-trained models in TensorFlow SavedModel format should be published to [TensorFlow Hub](https://tfhub.dev/).
+* Pre-trained models in TensorFlow SavedModel format should be published
+  to [TensorFlow Hub](https://tfhub.dev/).
 
 ### Documentation
 
