@@ -6,8 +6,8 @@ machine learning models to the TensorFlow Model Garden.
 We provide a :pencil: [README template](https://github.com/tensorflow/models/blob/master/.github/README_TEMPLATE.md)
 that describes the information required for publishing a new code implementation.
 
-To contribute a new research paper code, please provide your plans using GitHub
-issues in this repository before making any pull requests.
+To contribute a new research paper code, **please provide your plans using GitHub
+issues in this repository before making any pull requests**.
 
 ## Requirements
 
