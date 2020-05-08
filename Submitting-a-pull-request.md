@@ -10,7 +10,7 @@ your pull request being accepted:
   that are not dependent upon each other, please submit them
   as separate pull requests.
 * The pull request should have a useful title and description.
-  * Explain the rationale for your change in the pull request using a [pull request template](https://github.com/tensorflow/models/blob/master/.github/PULL_REQUEST_TEMPLATE/pull_request_template.md).
+  * Explain the rationale for your change in the pull request using a [pull request template](https://github.com/tensorflow/models/blob/master/.github/PULL_REQUEST_TEMPLATE.md).
 
 ## Additional Resources
 
