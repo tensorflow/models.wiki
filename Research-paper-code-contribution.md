@@ -19,9 +19,9 @@ the TensorFlow Model Garden repository.
 
 | Directory | Requirements |
 |-----------|--------------|
-| [official](official) | • Provide a model implemented in TensorFlow 2<br />• Use the modelling libraries provided by the Model Garden<br />• Provide baseline results<br />• Support distributed training on GPUs ***and*** TPUs<br />• Reasonable performance on GPUs ***and*** TPUs<br />• Need a SLA (Service Level Agreement) for community support<br />• Pass the TensorFlow code usability review process |
-| [research](research) | • Provide a model implemented in TensorFlow 2<br />• Use the modelling libraries provided by the Model Garden for supported ML tasks<br />• Provide baseline results <br />• Reasonable performance on GPUs ***or*** TPUs<br />• Need a SLA (Service Level Agreement) for community support  |
-| [community](community) | • Models implemented in TensorFlow 2 by external contributors<br />• Reproduce the paper results<br /> |
+| [official](https://github.com/tensorflow/models/tree/master/official) | • Provide a model implemented in TensorFlow 2<br />• Use the modelling libraries provided by the Model Garden<br />• Provide baseline results<br />• Support distributed training on GPUs ***and*** TPUs<br />• Reasonable performance on GPUs ***and*** TPUs<br />• Need a SLA (Service Level Agreement) for community support<br />• Pass the TensorFlow code usability review process |
+| [research](https://github.com/tensorflow/models/tree/master/research) | • Provide a model implemented in TensorFlow 2<br />• Use the modelling libraries provided by the Model Garden for supported ML tasks<br />• Provide baseline results <br />• Reasonable performance on GPUs ***or*** TPUs<br />• Need a SLA (Service Level Agreement) for community support  |
+| [community](https://github.com/tensorflow/models/tree/master/community) | • Models implemented in TensorFlow 2 by external contributors<br />• Reproduce the paper results<br /> |
 
 ### Model selection
 
