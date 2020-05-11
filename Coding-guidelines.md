@@ -42,6 +42,10 @@ and [Guide to the Keras Functional API](https://keras.io/getting-started/functio
 * Any code changes that harm usability
 * Any complicated custom training loop implementations
 
+## Data Dependencies
+
+* The TensorFlow Model Garden is a code-only repository. Your data or image files should be hosted elsewhere (e.g., Google Cloud Storage bucket).
+
 ## Code examples and templates
 
 * Code examples and templates will be provided here soon.
