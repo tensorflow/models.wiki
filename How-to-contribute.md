@@ -9,7 +9,7 @@ We recommend that you start by trying one of the smaller and easier issues first
 If you decide to start on an issue, leave a comment so that other people know
 that you're working on it.
 
-[![Contribution welcome](https://img.shields.io/github/issues/tensorflow/models/stat%3Acontributions%20welcome)](https://github.com/tensorflow/models/labels/stat%3Acontributions%20welcome)
+[![Contribution welcome](https://img.shields.io/github/issues/tensorflow/models/stat%3Ahelp%20wanted)](https://github.com/tensorflow/models/labels/stat%3Ahelp%20wanted)
 [![type:bug](https://img.shields.io/github/issues/tensorflow/models/type%3Abug)](https://github.com/tensorflow/models/labels/type%3Abug)
 
 If you are interested in **implementing a research paper code in TensorFlow 2**,
