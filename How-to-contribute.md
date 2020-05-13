@@ -16,7 +16,7 @@ If you are interested in **implementing a research paper code in TensorFlow 2**,
 please take a look at the issues with the following tag. Please pick a research
 paper code waiting for contribution.
 
-[![stat:paper code welcome](https://img.shields.io/github/issues/tensorflow/models/stat%3Apaper%20code%20welcome)](https://github.com/tensorflow/models/labels/stat%3Apaper%20code%20welcome)
+[![stat:paper code welcome](https://img.shields.io/github/issues/tensorflow/models/help%20wanted%3Apaper%20code)](https://github.com/tensorflow/models/labels/help%20wanted%3Apaper%20code)
 
 If you want to contribute a new research paper code, please read our
 [[research paper code contribution]] guidelines.
