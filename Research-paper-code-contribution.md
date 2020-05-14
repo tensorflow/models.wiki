@@ -1,5 +1,7 @@
 # How to contribute a research paper code implementation
 
+[![help wanted:paper code](https://img.shields.io/github/issues/tensorflow/models/help%20wanted%3Apaper%20code)](https://github.com/tensorflow/models/labels/help%20wanted%3Apaper%20code)
+
 We encourage researchers to publish new state-of-the-art
 machine learning models to the TensorFlow Model Garden.
 
