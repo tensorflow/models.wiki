@@ -17,6 +17,8 @@
 [![stat:contribution welcome](https://img.shields.io/github/issues/tensorflow/models/help%20wanted)](https://github.com/tensorflow/models/labels/help%20wanted)
 [![stat:code welcome](https://img.shields.io/github/issues/tensorflow/models/help%20wanted%3Apaper%20code)](https://github.com/tensorflow/models/labels/help%20wanted%3Apaper%20code)
 
+[![stackoverflow](https://img.shields.io/stackexchange/stackoverflow/t/tensorflow-model-garden)](https://stackoverflow.com/questions/tagged/tensorflow-model-garden)
+
 ## PyPI Download Stats
 
 | PyPI | Stats |
