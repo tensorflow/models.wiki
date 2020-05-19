@@ -14,8 +14,8 @@
 [![models:official](https://img.shields.io/github/issues/tensorflow/models/models%3Aofficial)](https://github.com/tensorflow/models/labels/models%3Aofficial)
 [![models:research](https://img.shields.io/github/issues/tensorflow/models/models%3Aresearch)](https://github.com/tensorflow/models/labels/models%3Aresearch)
 
-[![stat:contribution welcome](https://img.shields.io/github/issues/tensorflow/models/help%20wanted)](https://github.com/tensorflow/models/labels/help%20wanted)
-[![stat:code welcome](https://img.shields.io/github/issues/tensorflow/models/help%20wanted%3Apaper%20code)](https://github.com/tensorflow/models/labels/help%20wanted%3Apaper%20code)
+[![help wanted](https://img.shields.io/github/issues/tensorflow/models/help%20wanted)](https://github.com/tensorflow/models/labels/help%20wanted)
+[![help wanted:paper code](https://img.shields.io/github/issues/tensorflow/models/help%20wanted%3Apaper%20code)](https://github.com/tensorflow/models/labels/help%20wanted%3Apaper%20code)
 
 [![stackoverflow](https://img.shields.io/stackexchange/stackoverflow/t/tensorflow-model-garden)](https://stackoverflow.com/questions/tagged/tensorflow-model-garden)
 
