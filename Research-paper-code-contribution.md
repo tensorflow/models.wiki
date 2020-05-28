@@ -41,7 +41,7 @@ the TensorFlow Model Garden repository.
 ### Documentation
 
 * Use the [README template](https://github.com/tensorflow/models/blob/master/.github/README_TEMPLATE.md) that describes the information required for publishing a new code implementation.
-* For community models, we recommend to use [Read the Docs](https://readthedocs.org/) for hosting documentation.
+* We also recommend to use [Read the Docs](https://readthedocs.org/) for hosting documentation.
   * Documentation can be automatically generated from your repository.
   * Please see [Read the Docs Template](https://github.com/readthedocs/template/tree/master/docs).
 
