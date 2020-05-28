@@ -5,9 +5,6 @@
 We encourage researchers to publish new state-of-the-art
 machine learning models to the TensorFlow Model Garden.
 
-We provide a :pencil: [README template](https://github.com/tensorflow/models/blob/master/.github/README_TEMPLATE.md)
-that describes the information required for publishing a new code implementation.
-
 To contribute a new research paper code, **please provide your plans using GitHub
 issues in this repository before making any pull requests**.
 
@@ -43,8 +40,9 @@ the TensorFlow Model Garden repository.
 
 ### Documentation
 
-* Should use [Read the Docs](https://readthedocs.org/) for hosting documentation
+* Use the [README template](https://github.com/tensorflow/models/blob/master/.github/README_TEMPLATE.md) that describes the information required for publishing a new code implementation.
+* For community models, we recommend to use [Read the Docs](https://readthedocs.org/) for hosting documentation.
   * Documentation can be automatically generated from your repository.
-  * [Read the Docs Template](https://github.com/readthedocs/template/tree/master/docs)
+  * Please see [Read the Docs Template](https://github.com/readthedocs/template/tree/master/docs).
 
 Note: Exceptions can be made case by case basis.
