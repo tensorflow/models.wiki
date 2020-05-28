@@ -46,3 +46,5 @@ the TensorFlow Model Garden repository.
 * Should use [Read the Docs](https://readthedocs.org/) for hosting documentation
   * Documentation can be automatically generated from your repository.
   * [Read the Docs Template](https://github.com/readthedocs/template/tree/master/docs)
+
+Note: Exceptions can be made case by case basis.
