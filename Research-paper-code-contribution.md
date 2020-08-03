@@ -24,7 +24,7 @@ the TensorFlow Model Garden repository.
 
 ### Model selection
 
-* A model from the paper accepted at top machine learning venues
+* A model from the paper accepted at top machine learning venues or
 * A state-of-the-art model from a pre-publication available at [arXiv](https://arxiv.org/)
 
 ### Model accuracy and performance
