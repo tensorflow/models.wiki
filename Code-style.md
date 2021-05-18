@@ -16,6 +16,11 @@ Please use Pylint version 2.4.4.
 pip install pylint==2.4.4
 pylint --rcfile=pylintrc myfile.py
 ```
+Be sure to run it before you push your commits.
+
+## TensorFlow Conventions
+
+Follow the guidance in the [TensorFlow Style Guide - Conventions](https://www.tensorflow.org/community/contribute/code_style#tensorflow_conventions_and_special_uses).
 
 ## Coding style for other languages
 
