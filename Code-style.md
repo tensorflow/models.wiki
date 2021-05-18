@@ -14,7 +14,7 @@ Please use Pylint version 2.4.4.
 
 ```bash
 pip install pylint==2.4.4
-pylint --rcfile=pylint.rcfile myfile.py
+pylint --rcfile=pylintrc myfile.py
 ```
 
 ## Coding style for other languages
