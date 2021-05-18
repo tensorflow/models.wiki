@@ -10,8 +10,10 @@ available from TensorFlow.
 To install `pylint` and check a file
 with `pylint` against TensorFlow's custom style definition:
 
+Please use Pylint version 2.4.4.
+
 ```bash
-pip install pylint
+pip install pylint==2.4.4
 pylint --rcfile=pylint.rcfile myfile.py
 ```
 
