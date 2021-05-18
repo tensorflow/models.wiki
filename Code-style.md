@@ -4,7 +4,7 @@ Changes to Python code should conform to
 [Google Python Style Guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md)
 
 Use `pylint` to check your Python changes.
-Download a [pylint configuration file](https://github.com/tensorflow/models/blob/master/official/utils/testing/pylint.rcfile)
+Download a [pylint configuration file](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/tools/ci_build/pylintrc)
 available from TensorFlow.
 
 To install `pylint` and check a file
