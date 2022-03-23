@@ -44,9 +44,9 @@ Our most common contributions include code, documentation, and community support
 * Answer questions on [Stack Overflow](https://stackoverflow.com/questions/tagged/tensorflow-model-garden).
 * Contribute example notebooks.
 * Investigate bugs and issues on GitHub.
-* Review and comment on [pull requests](../../pulls)
+* Review and comment on [pull requests](../pulls)
   from other developers.
-* Report an [issue](../../issues/new/choose).
+* Report an [issue](../issues/new/choose).
 * Give a “thumbs up” 👍 on issues that are relevant to you.
 * Reference [TensorFlow Model Garden](https://github.com/tensorflow/models) in your blogs, papers, and articles.
 * Talk about TensorFlow Model Garden on social media.
